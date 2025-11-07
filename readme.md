@@ -1,4 +1,4 @@
-# CRUD de Livros
+# CRUD de Carros
 
 Projeto simples para demonstrar testes de API utilizando Node.js e um front-end em HTML, CSS e JavaScript para interagir com a API. Agora a aplicação é servida por meio de um servidor Express, garantindo um ambiente HTTP adequado para consumo correto dos recursos e para a realização de testes.
 
